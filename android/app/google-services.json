@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "222298890466",
+    "project_id": "first-backend-6e852",
+    "storage_bucket": "first-backend-6e852.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222298890466:android:dabe22439ec7926bcf7ebb",
+        "android_client_info": {
+          "package_name": "com.example.game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAujyctM4dcnoGhYkiWvBVN9FW1gbtfYLY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
